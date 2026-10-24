@@ -69,9 +69,19 @@
               "icon": "lucide-file",
               "title": "Arrow Flight Physics"
             }
+          },
+          {
+            "id": "7dd6579534fb4fe1",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -236,13 +246,13 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "e4a9072876b791e3",
+  "active": "691cc957ca24ef8f",
   "lastOpenFiles": [
     "Documentation/Archery/Archery State Machine.canvas",
     "Documentation/Archery/Arrow Flight Physics.md",
-    "fklu5gok.hah~",
     "Documentation/Archery/Archery Code Design.excalidraw.md",
     "Documentation/Archery/Archery Roadmap.md",
+    "fklu5gok.hah~",
     "Intermediate/Build/Win64/x64/UnrealEditor/Development/ScarletCombat/UnrealEditor-ScarletCombat.sup.lib",
     "Intermediate/Build/Win64/x64/UnrealEditor/Development/ScarletCombat/UnrealEditor-ScarletCombat.sup.exp",
     "Intermediate/Build/Win64/x64/UnrealEditor/Development/ScarletCombat/UnrealEditor-ScarletCombat.lib",
